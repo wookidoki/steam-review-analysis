@@ -1,0 +1,54 @@
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Large data files (raw reviews)
+data/all_reviews_timeseries.csv
+data/all_reviews_with_sentiment.csv
+data/additional_reviews.csv
+data/additional_with_sentiment.csv
+data/raw/
+
+# Old analysis artifacts
+data_with_playtime.csv
+final_analysis_with_playtime.csv
+prototype_results.csv
+test_*.csv
+paper1_*.csv
+paper2_*.csv
+paper3_*.csv
+paper_focused_*.csv
+FINAL_*.csv
+
+# Old docs
+PAPER1_*.md
+NEW_FRAMEWORK.md
+PAPER1_IMPROVEMENTS.md
+
+# Archive
+_archive/
+
+# Virtual env
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache
+transformers_cache/
+torch_cache/
